@@ -50,3 +50,17 @@ for emp in data:
     print("Salary = ", emp["salary"])
     print("-----------------------------------")
 
+
+# Employee JSON project ko extend karo:
+# - Employee add karne ka function.
+# - All employees view karne ka function.
+# - Employee ID se search karne ka function.
+# - Salary ₹40,000 se zyada wale employees filter karne ka function.
+# - Updated data JSON file mein save karna.
+
+def add_employee(employees):
+    employee = load_employee()
+    employee.append(employees)
+    save_employee(employee)
+    print("employee added successfully !!")
+
