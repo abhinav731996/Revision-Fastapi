@@ -65,4 +65,3 @@ def add_employee(employees):
     print("employee added successfully !!")
 
  
-1
