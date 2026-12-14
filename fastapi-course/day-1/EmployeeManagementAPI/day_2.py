@@ -70,3 +70,4 @@ def create_employee(employee:EmployeeCreate):
         "message" : "Employee created successfully",
         "employee" : employee
     }
+
